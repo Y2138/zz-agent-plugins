@@ -10,7 +10,7 @@
     {
       "name": "specz",
       "source": "./specz",
-      "description": "A lightweight engineering-state and design-review protocol for capable coding models, with optional checkpoints, governed evidence, and structured human review briefs.",
+      "description": "A lightweight engineering-state protocol for capable coding models, with recoverable checkpoints, outcome-based work units, evidence-aware verification, and optional design documents.",
       "category": "productivity",
       "keywords": [
         "specz",

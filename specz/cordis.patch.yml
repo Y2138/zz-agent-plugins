@@ -1,0 +1,4 @@
+# Specz: 注册 specz 与 specz-brief 两个技能。
+- insert:
+    - id: specz
+      name: specz

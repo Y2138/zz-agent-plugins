@@ -1,6 +1,6 @@
 # zz-agent-plugins
 
-双端兼容的插件仓库，所有插件同时支持 Codex 和 Claude Code；Specz 与 Specx 也可作为 Pi Coding Agent skills 使用。
+双端兼容的插件仓库，所有插件同时支持 Codex 和 Claude Code；Specz 同时提供 DeepSeek Harness 插件形态，Specz 与 Specx 也可作为 Pi Coding Agent skills 使用。
 
 ## 仓库结构
 
@@ -20,7 +20,7 @@ zz-agent-plugins/
 
 ## 插件说明
 
-- **specz**：面向高能力编码模型的上层工程协议，按当前任务事实定位与恢复设计、执行和验证；需要独立设计文档时由父流程委派 `specz-brief`。
+- **specz**：面向高能力编码模型的上层工程状态协议，维护最小恢复状态，按可验证交付结果推进，复用有效证据；需要独立设计文档时由父流程委派 `specz-brief`。DeepSeek Harness 安装见 `specz/README.md`。
 - **specx**：面向需要更多流程约束的轻量模型。保留 clarify、plan、run、archive 等完整阶段和结构化 artifacts。
 - **prd-designz**：产品设计与 UI 原型插件，包含新项目设计规格原型、存量项目 UI skill 生成和项目规范原型生成能力。
 - **html-agent**：为授权目录中的多个本地 HTML 提供页面内问答、资料搜索与修改建议，不修改文件。运行方式见 `html-agent/README.md`。

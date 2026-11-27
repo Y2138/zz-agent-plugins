@@ -1,7 +1,7 @@
 {
   "name": "specz",
-  "version": "2.5.1",
-  "description": "A lightweight engineering-state and design-review protocol for capable coding models, with optional checkpoints, governed evidence, and structured human review briefs.",
+  "version": "2.6.0",
+  "description": "A lightweight engineering-state protocol for capable coding models, with recoverable checkpoints, outcome-based work units, evidence-aware verification, and optional design documents.",
   "author": {
     "name": "zane",
     "url": "https://github.com/Y2138"
@@ -19,8 +19,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Specz",
-    "shortDescription": "Lightweight state, evidence, and design review for capable coding models.",
-    "longDescription": "Specz governs an engineering task from its current stage: it reconstructs goals, design, execution, approvals, and verification from task facts and durable state. It delegates design-document work to specz-brief when needed and resumes the parent task afterward. Ordinary tasks can execute directly; durable checkpoints and governed evidence are used when recovery, collaboration, approval, or audit requires them.",
+    "shortDescription": "Recoverable task state, outcome-based execution, and focused design documents.",
+    "longDescription": "Specz preserves the minimum state needed to resume an engineering task, work through independently verifiable outcomes, and assess completion from valid evidence. It delegates design documents to specz-brief only when they add value. Models choose their implementation methods; ordinary tasks execute directly, while recovery, collaboration, approval, and audit use durable checkpoints.",
     "developerName": "zane",
     "category": "Productivity",
     "capabilities": [

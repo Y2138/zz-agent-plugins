@@ -1,4 +1,4 @@
 interface:
   display_name: "Specz"
-  short_description: "从任务任意阶段定位与恢复工程状态，调度设计、执行和验证"
-  default_prompt: "使用 $specz 判断是否接管本任务，定位当前阶段并恢复下一步，按需委派设计文档子技能。"
+  short_description: "维护最小恢复状态，按交付结果推进任务，按有效证据判断完成"
+  default_prompt: "使用 $specz 定位当前进度，按需维护最小账本，推进下一个可验证的交付单元并复用有效证据。"
