@@ -1,11 +1,13 @@
 ---
-name: project-design-md
-description: 从已有前端项目、运行页面、截图、样式配置或设计资料中提取轻量 DESIGN.md。用于把存量项目的 UI 风格、视觉规则、组件气质、布局密度和交互习惯沉淀为可复用的设计契约；不生成 HTML 原型，不打包项目专属 skill，不做完整组件资产提取。触发词：旧项目设计规范、提取 DESIGN.md、项目风格提取、存量项目 UI 规范、现有项目设计语言、extract design md、existing project design spec。
+name: extract-design-md
+description: 从已有前端项目、运行页面、截图、样式配置或设计资料中提取轻量 DESIGN.md。用于把存量项目的 UI 风格、视觉规则、组件气质、布局密度和交互习惯沉淀为可复用的设计契约；不生成 HTML 原型，不生成可复用 assets，不做组件资产打包。触发词：旧项目设计规范、提取 DESIGN.md、项目风格提取、存量项目 UI 规范、现有项目设计语言、extract design md、existing project design spec。
 ---
 
-# project-design-md · 存量项目 DESIGN.md 提取
+# extract-design-md · 存量项目 DESIGN.md 提取
 
 从已有前端项目中提取轻量 `DESIGN.md`。本 skill 只负责把项目 UI 风格文档化，不负责生成原型、实现页面或打包长期可复用资产。
+
+产出的 `DESIGN.md` 可直接交给 `project-ui-prototyper` 生成项目一致原型。
 
 ## 目标
 
@@ -30,7 +32,7 @@ description: 从已有前端项目、运行页面、截图、样式配置或设�
 - 不根据产品原型图再生成 HTML 原型
 - 不把页面截图直接翻译成生产代码
 - 不抽取完整组件 API、业务字段、路由、状态管理或工程架构
-- 不生成 `assets/`、示例 HTML、组件脚手架或项目专属 skill
+- 不生成 `assets/`、示例 HTML、组件脚手架或项目专属原型能力
 - 不凭少量截图发明完整设计系统
 
 ## 输入门禁

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PRD Designz">
+  <rect width="64" height="64" rx="14" fill="#7C3AED"/>
+  <g fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5">
+    <rect x="13" y="13" width="38" height="28" rx="4"/>
+    <path d="M13 22h38"/>
+    <path d="M19 17.5h.01M24 17.5h.01M29 17.5h.01"/>
+  </g>
+  <path d="M40 42l8-8 5 5-8 8-6.5 1.5L40 42z" fill="#DDD6FE" stroke="#7C3AED" stroke-linejoin="round" stroke-width="1.5"/>
+  <path d="M20 52l11-7 9 6" fill="none" stroke="#DDD6FE" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/>
+</svg>

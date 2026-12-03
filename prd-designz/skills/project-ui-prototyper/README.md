@@ -2,9 +2,11 @@
 
 基于已有项目 UI 规则，从 PRD、草图、线框图生成与项目一致的 DESIGN.md 和 HTML 原型。
 
+推荐流程：`extract-design-md` → `project-ui-prototyper`。
+
 ## 能力
 
-- **项目 UI 规则消费**：加载 project skill 或 design tokens/组件模式/布局规则
+- **项目 UI 规则消费**：加载 `extract-design-md` 产出的 `DESIGN.md`、project skill 或 design tokens/组件模式/布局规则
 - **需求到模式映射**：将 PRD 页面/流程自动映射到最接近的已有项目页面原型
 - **DESIGN.md 生成**：面向页面的精简设计规格
 - **HTML 原型生成**：独立 `.html` 文件，双击可开，无需构建步骤

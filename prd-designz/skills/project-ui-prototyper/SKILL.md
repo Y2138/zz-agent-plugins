@@ -1,6 +1,6 @@
 ---
 name: project-ui-prototyper
-description: 基于已有项目 UI 规则，从 PRD、页面需求、流程图、截图、线框图或手绘草稿生成与项目一致的 DESIGN.md 和独立 HTML 原型。使用项目专属原型 skill、原始 UI 技术栈、Design Token、组件模式、布局规则和交互约定，产出可在浏览器预览的单文件 HTML。触发词：项目原型、PRD转原型、草图转原型、线框图转原型、页面还原、UI还原、设计还原、project prototype、sketch to prototype、wireframe to HTML、mockup from PRD。
+description: 基于已有项目 UI 规则，从 PRD、页面需求、流程图、截图、线框图或手绘草稿生成与项目一致的 DESIGN.md 和独立 HTML 原型。使用 `extract-design-md` 产出的 `DESIGN.md`、项目专属原型 skill、原始 UI 技术栈、Design Token、组件模式、布局规则和交互约定，产出可在浏览器预览的单文件 HTML。触发词：项目原型、PRD转原型、草图转原型、线框图转原型、页面还原、UI还原、设计还原、project prototype、sketch to prototype、wireframe to HTML、mockup from PRD。
 ---
 
 # project-ui-prototyper · 项目一致原型生成
@@ -11,7 +11,8 @@ description: 基于已有项目 UI 规则，从 PRD、页面需求、流程图�
 
 至少一个项目 UI 来源：
 
-- 生成的 project-specific 原型 skill
+- `extract-design-md` 产出的 `DESIGN.md`
+- 已有的 project-specific 原型 skill（如有）
 - `design-tokens.md`、`component-patterns.md`、`layout-patterns.md`、`interaction-patterns.md` 或等效的项目 UI reference
 - 截图或运行中的页面（仅在没有正式 project skill 时作为降级来源）
 
@@ -31,7 +32,7 @@ description: 基于已有项目 UI 规则，从 PRD、页面需求、流程图�
 
 ### Phase 1 · 加载项目 UI 规则
 
-1. 读取相关 project skill 或 references
+1. 读取 `extract-design-md` 产出的 `DESIGN.md`、相关 project skill 或 references
 2. 识别：技术栈、组件库、Token、组件模式、页面原型、布局密度、交互状态
 
 ### Phase 2 · 理解产品需求
@@ -86,7 +87,7 @@ description: 基于已有项目 UI 规则，从 PRD、页面需求、流程图�
 
 ## 失败模式与兜底
 
-- 如果项目 UI 规则缺失或不可读，则索取 project skill、references 或截图；仍缺时转 builder，不生成“项目一致”原型。
+- 如果项目 UI 规则缺失或不可读，则先运行 `extract-design-md`，或索取 project skill、references、截图；仍缺时不生成“项目一致”原型。
 - 如果产品输入缺关键状态或流程，则只问影响布局/流程/状态的问题；仍缺时用已有状态并标注假设。
 - 如果草图视觉与项目 UI 冲突，则保留结构意图，丢弃粗糙视觉；无法裁决时停下确认。
 - 如果找不到可映射模式，则选最接近模式并说明差距；扩展最小且写入摘要。

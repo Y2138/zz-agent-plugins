@@ -51,7 +51,7 @@
     {
       "name": "prd-designz",
       "displayName": "PRD Designz",
-      "description": "Product design and UI prototype skills for new-product design direction, existing-project UI skill generation, and project-consistent prototyping.",
+      "description": "Product design and UI prototype skills for new-product design direction, existing-project DESIGN.md extraction, and project-consistent prototyping.",
       "source": {
         "source": "local",
         "path": "./prd-designz"
