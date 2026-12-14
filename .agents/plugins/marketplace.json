@@ -109,6 +109,21 @@
         "installation": "AVAILABLE",
         "authentication": "ON_INSTALL"
       }
+    },
+    {
+      "name": "natural-zh",
+      "displayName": "natural-zh",
+      "description": "为问答、技术解释和工作沟通提供自然、清楚的中文表达指令。",
+      "source": {
+        "source": "local",
+        "path": "./natural-zh"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity",
+      "keywords": ["chinese", "writing", "style"]
     }
   ]
 }

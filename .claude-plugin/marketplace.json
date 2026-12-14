@@ -69,6 +69,13 @@
         "local",
         "documents"
       ]
+    },
+    {
+      "name": "natural-zh",
+      "source": "./natural-zh",
+      "description": "为问答、技术解释和工作沟通提供自然、清楚的中文表达指令。",
+      "category": "productivity",
+      "keywords": ["chinese", "writing", "style"]
     }
   ]
 }

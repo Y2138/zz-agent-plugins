@@ -1,0 +1,13 @@
+{
+  "name": "natural-zh",
+  "version": "0.1.1",
+  "description": "为问答、技术解释和工作沟通提供自然、清楚的中文表达指令。",
+  "author": {
+    "name": "zane",
+    "url": "https://github.com/Y2138"
+  },
+  "homepage": "https://github.com/Y2138/zz-agent-plugins/tree/main/natural-zh",
+  "repository": "https://github.com/Y2138/zz-agent-plugins",
+  "license": "MIT",
+  "keywords": ["chinese", "writing", "style"]
+}

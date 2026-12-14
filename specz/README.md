@@ -1,6 +1,6 @@
 # Specz 插件
 
-当前版本：`2.6.0`
+当前版本：`2.6.1`
 
 Specz 是面向高能力编码模型的上层工程状态协议：保存最小恢复状态，明确当前交付单元，按有效证据判断完成。用户要求使用、本任务已有账本，或任务需要恢复、协作、审批与审计时启用；普通任务直接完成。
 
@@ -83,7 +83,7 @@ Pi Coding Agent 从仓库根目录安装时会同时发现 Specz 与 Specx 的 s
 
 ### DeepSeek Harness
 
-`specz` 同时是 DeepSeek Harness 插件（bundle），安装后向 `ctx.skills` 注册两个技能：
+`specz` bundle 支持 DeepSeek Harness `0.3.0-rc.1`，安装后向 `ctx.skills` 注册两个技能。
 
 - `specz`：模型和用户都可调用，进入状态协议主流程。
 - `specz-brief`：仅用户显式调用（输入 `/specz-brief`）；模型侧不进入技能目录，由 `specz` 按 `../specz-brief/SKILL.md` 直接读取。

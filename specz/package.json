@@ -1,6 +1,6 @@
 {
   "name": "specz",
-  "version": "2.6.0",
+  "version": "2.6.1",
   "description": "A lightweight engineering-state protocol for capable coding models, with recoverable checkpoints, outcome-based work units, evidence-aware verification, and optional design documents.",
   "author": {
     "name": "zane",
@@ -49,6 +49,6 @@
     }
   },
   "engines": {
-    "dsh": ">=0.1.0-rc.7 <0.3.0-0"
+    "dsh": ">=0.1.0-rc.7 <0.4.0-0"
   }
 }

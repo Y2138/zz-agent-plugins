@@ -23,7 +23,7 @@
 
 ### DeepSeek Harness
 
-`prd-designz` 同时是 DeepSeek Harness 插件（bundle），安装后向 `ctx.skills` 注册 3 个技能，模型和用户均可调用：
+`prd-designz` bundle 支持 DeepSeek Harness `0.3.0-rc.1`，安装后向 `ctx.skills` 注册 3 个技能，模型和用户均可调用。
 
 - `design-md`
 - `extract-design-md`

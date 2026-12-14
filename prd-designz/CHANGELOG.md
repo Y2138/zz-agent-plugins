@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1
+
+- 支持在 DeepSeek Harness `0.3.0-rc.1` 中安装和加载三个设计与原型技能。
+
 ## 0.3.0 - 2026-12-03
 
 - 精简为 `design-md`、`extract-design-md`、`project-ui-prototyper` 三个技能。
