@@ -8,6 +8,7 @@
 - `specx`：轻量模型的完整规范工作流，包含可选 SessionStart reminder。
 - `html-agent`：本地多页 HTML 只读问答助手；复制整个插件以保留本地运行时，不安装 hooks。
 - `natural-zh` 在会话开始时加载通用中文表达指令。
+- `teachz` 提供互动课件、教案、课堂演示和逐题辅导。保留技能目录内的 `assets/` 样例。
 
 ## 来源与目标
 

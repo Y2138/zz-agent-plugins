@@ -1,0 +1,20 @@
+{
+  "name": "teachz",
+  "version": "0.1.0",
+  "description": "将知识点或资料做成互动课件、授课教案和演示文稿，支持逐题辅导与理解检查。",
+  "author": {
+    "name": "zane",
+    "url": "https://github.com/Y2138"
+  },
+  "homepage": "https://github.com/Y2138/zz-agent-plugins/tree/main/teachz",
+  "repository": "https://github.com/Y2138/zz-agent-plugins",
+  "license": "MIT",
+  "keywords": [
+    "teaching",
+    "interactive",
+    "lesson",
+    "slides",
+    "tutor"
+  ],
+  "skills": "./skills/"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Teachz"
+  short_description: "把知识点做成零基础互动课件、课堂演示或教案，支持逐题辅导和练习反馈"
+  default_prompt: "用 $teachz 做一节零基础市盈率互动课，让我先猜、再动手算、最后换个案例练习。"

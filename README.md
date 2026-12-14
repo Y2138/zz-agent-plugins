@@ -15,6 +15,7 @@ zz-agent-plugins/
 ├── html-agent/                        # 本地多页 HTML 只读问答助手
 ├── media-prompt/                       # 媒体提示插件
 ├── natural-zh/                        # 中文自然表达插件
+├── teachz/                            # 互动课件、教案、演示与逐题辅导
 ├── codex-plugin-add.md                 # Codex 合并安装说明
 └── README.md
 ```
@@ -27,6 +28,7 @@ zz-agent-plugins/
 - **html-agent**：为授权目录中的多个本地 HTML 提供页面内问答、资料搜索与修改建议，不修改文件。运行方式见 `html-agent/README.md`。
 - **media-prompt**：生成和处理媒体相关提示与内容。
 - **natural-zh** 在会话开始时加载通用中文表达指令，适用于日常问答、技术解释和工作沟通。[各宿主接入方式](natural-zh/README.md)
+- **Teachz** 将知识点或资料做成零基础互动课件、教案和课堂演示，支持逐题辅导。[使用与安装](teachz/README.md)
 
 ## 如何选择
 
@@ -58,6 +60,7 @@ zz-agent-plugins/
 | 插件 | 接入方式 |
 |---|---|
 | `natural-zh` | 安装 bundle，由插件追加中文表达提示词。[安装方式](natural-zh/README.md#deepseek-harness) |
+| `teachz` | 将 `teachz/skills/teachz/` 连同样例合并到项目的 `.agents/skills/teachz/`。[教学模式与示例](teachz/README.md) |
 | `specz`、`prd-designz` | 安装 bundle，分别见 [Specz 安装说明](specz/README.md#deepseek-harness)和 [PRD Designz 安装说明](prd-designz/README.md#deepseek-harness)。 |
 | `specx`、`media-prompt`、`html-agent` | 通过下文的项目级 Agent Skills 接入。Specx 通过 `/specx-flow` 启动。HTML Agent 的本地运行方式和依赖见[插件说明](html-agent/README.md)。 |
 

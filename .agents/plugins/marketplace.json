@@ -124,6 +124,27 @@
       },
       "category": "Productivity",
       "keywords": ["chinese", "writing", "style"]
+    },
+    {
+      "name": "teachz",
+      "source": {
+        "source": "local",
+        "path": "./teachz"
+      },
+      "description": "将知识点或资料做成互动课件、授课教案和演示文稿，支持逐题辅导与理解检查。",
+      "category": "Productivity",
+      "keywords": [
+        "teaching",
+        "interactive",
+        "lesson",
+        "slides",
+        "tutor"
+      ],
+      "displayName": "Teachz",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      }
     }
   ]
 }

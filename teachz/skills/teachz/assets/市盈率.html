@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teachz 市盈率入门</title>
+<style>
+* {box-sizing:border-box}
+body {margin:0;background:#f8f6ef;color:#183d34;font:18px/1.7 system-ui,sans-serif}
+main,header,nav {width:min(940px,92%);margin:auto}
+header,nav,label,.row {display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,nav {padding:16px 0;border-bottom:1px solid #b6cbc1}
+header b {font: bold 24px Georgia,serif}
+button,summary,input {cursor:pointer}
+button {font:inherit;font-size:16px;border-radius:8px;background:#fffefa;border:1px solid #abbeb6;color:inherit;padding:7px 15px}
+button:hover,button[aria-pressed=true],#next {background:#124f41;color:white}
+button:disabled {opacity:.45;cursor:default}
+section {padding:36px 0;border-bottom:1px solid #b6cbc1}
+h1,h2 {font-size:clamp(28px,4.3vw,48px);line-height:1.25;letter-spacing:-.04em;margin:12px 0 18px}
+p {margin:12px 0}
+small,summary {color:#41665b}
+summary {font-weight:600}
+details {margin-top:20px}
+.grid {display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:20px}
+.panel {background:#16483c;color:#faf8ee;border-radius:18px;padding:22px}
+.panel strong {display:block;font-size:clamp(26px,4vw,40px);color:#e2f79d;font-variant-numeric:tabular-nums}
+.panel p {font-size:16px}
+.track {height:14px;background:#477567;border-radius:3px;overflow:hidden}
+#fill {background:#e2f79d;height:100%}
+input {width:100%;accent-color:#15624a;margin:12px 0 20px}
+.row {justify-content:flex-start;gap:8px}
+#feedback {color:#075743;font-weight:600}
+nav[hidden] {display:none}
+body.deck section {border:0}
+body.deck main {font-size:clamp(18px,2vw,26px)}
+body.deck button {font-size:18px}
+body.deck nav {position:sticky;bottom:0;background:#f8f6ef;border-top:1px solid #b6cbc1}
+@media(max-width:680px){.grid{grid-template-columns:1fr}section{padding:22px 0}body{font-size:16px}}
+</style>
+</head>
+<body>
+<header><b>Teachz</b><button id="mode">切换到投屏</button></header>
+<main>
+<section>
+  <small>市盈率入门 · 10 分钟 · 虚构案例</small>
+  <h1>一年赚 10 万的面包店，<br>卖 100 万，怎么算贵不贵？</h1>
+  <p>先算个倍数。整家店的股权售价，相当于它过去一年净利润的多少倍？</p>
+  <details><summary>打开面包店的账本</summary>
+    <p>100 万 ÷ 10 万 = 10 倍。如果把店分成 5 万股，每股卖 20 元，每股对应的年利润是 2 元。换成每股的数，20 ÷ 2 仍然是 10 倍。</p>
+    <p>这个倍数叫市盈率，简称 PE。按过去 12 个月的每股收益计算，就叫滚动市盈率。</p>
+  </details>
+  <details class="notes"><summary>讲者提示 · 2 分钟</summary>假设股数固定，利润全部归普通股股东。先让学员口算整店，再追问拆成更多股会怎样。价格和每股收益按相同比例变化，倍数保持不变。</details>
+</section>
+<section>
+  <h2>股价跌了，市盈率会升吗？</h2>
+  <p>先猜一下，再依次点「只降价」和「盈利也下降」。两次股价都是 16 元。</p>
+  <div class="grid">
+    <div>
+      <label for="price">股价 <output id="priceValue"></output></label>
+      <input id="price" type="range" min="4" max="40" value="20">
+      <label for="earnings">过去一年每股收益 <output id="earningsValue"></output></label>
+      <input id="earnings" type="range" min="-1" max="5" step="0.5" value="2">
+      <div class="row">
+        <button data-pair="16,2">只降价</button><button data-pair="16,1">盈利也下降</button>
+        <button data-pair="16,-1">亏损</button><button data-pair="20,2">复位</button>
+      </div>
+    </div>
+    <div class="panel" aria-live="polite">
+      股价 ÷ 每股收益
+      <strong id="math"></strong>
+      <div id="plot"><div class="track"><div id="fill"></div></div><p id="scale"></p></div>
+      <p id="meaning"></p>
+    </div>
+  </div>
+  <details class="notes"><summary>讲者提示 · 4 分钟</summary>请学员解释从 10 倍到 8 倍再到 16 倍的变化。若只盯着股价，固定价格，单独调低每股收益。试试零收益和亏损。</details>
+</section>
+<section>
+  <h2>换两家店，谁的盈利买起来更便宜？</h2>
+  <p>甲店每股卖 12 元，过去一年每股赚 1 元。乙店每股卖 30 元，每股赚 3 元。买到同样 1 元的过去盈利，哪家花的钱更少？</p>
+  <div class="row" id="quiz"><button>甲店</button><button>乙店</button><button>两家一样</button></div>
+  <p id="feedback" role="status"></p>
+  <details class="notes"><summary>讲者提示 · 2 分钟</summary>请学员分别报出 12 倍和 10 倍。若只比较价格，问他各买一股能对应多少盈利。</details>
+</section>
+<section>
+  <h2>10 倍市盈率，多久能靠分红回本？</h2>
+  <p>假设面包店把今年赚的钱全用来买新烤箱。股东今年能拿到多少现金分红？试着用自己的话解释 10 倍的意思。</p>
+  <details><summary>对照自己的解释</summary>今年这笔利润的现金分红为零。10 倍表示过去一年每赚 1 元，市场现在给它 10 元的价格。未来的利润和分红都会变化，回本时间还得看实际收到的现金。</details>
+  <div class="panel"><b>滚动市盈率速查</b><p>股价 ÷ 过去 12 个月每股收益。比较时统一盈利口径，再看利润能否持续、未来增长和风险。亏损时，按每元正盈利比较价格的办法就失去了意义。</p></div>
+  <details class="notes"><summary>讲者提示 · 2 分钟</summary>听学员能否说清价格、过去的盈利和未来分红。最后请他举出一项判断面包店价值还需要了解的信息。</details>
+</section>
+</main>
+<nav hidden><button id="prev">← 上一页</button><span id="progress" aria-live="polite"></span><button id="next">下一页 →</button></nav>
+<script>
+const byId = id => document.getElementById(id);
+const price = byId('price');
+const earnings = byId('earnings');
+const presets = document.querySelectorAll('[data-pair]');
+function calculate() {
+  const p = price.valueAsNumber;
+  const e = earnings.valueAsNumber;
+  byId('priceValue').textContent = `${p} 元`;
+  byId('earningsValue').textContent = `${e} 元`;
+  presets.forEach(btn => btn.setAttribute('aria-pressed', btn.dataset.pair === `${p},${e}`));
+  byId('plot').hidden = e <= 0;
+  if (e <= 0) {
+    byId('math').textContent = e === 0 ? '每股收益为零' : `每股亏损 ${-e} 元`;
+    byId('meaning').textContent = e === 0 ? '分母为零，无法计算。' : '亏损时，负倍数无法用来比较每元正盈利的价格。';
+    return;
+  }
+  const ratio = p / e;
+  const rounded = Number(ratio.toFixed(2));
+  const limit = Number(price.max) / Number(earnings.step);
+  byId('math').textContent = `${p} ÷ ${e} ${rounded === ratio ? '=' : '≈'} ${rounded} 倍`;
+  byId('scale').textContent = `横条范围 0 至 ${limit} 倍`;
+  byId('fill').style.width = `${100 * ratio / limit}%`;
+  byId('meaning').textContent = p === 16 && e === 1
+    ? '相对于起点，股价降了两成，盈利少了一半。盈利降得更快，市盈率反而从 10 倍升到 16 倍。'
+    : `过去一年每赚 1 元，现在的价格约为 ${rounded} 元。`;
+}
+price.oninput = earnings.oninput = calculate;
+for (const btn of presets) {
+  btn.onclick = () => {
+    [price.value, earnings.value] = btn.dataset.pair.split(',');
+    calculate();
+  };
+}
+calculate();
+const choices = document.querySelectorAll('#quiz button');
+const feedback = [
+  '甲店每股价格低，但每股盈利也少。甲店是 12 ÷ 1，试算乙店的倍数再选一次。',
+  '答对了。甲店是 12 倍，乙店是 10 倍。买到同样 1 元的过去盈利，乙店少花 2 元。',
+  '如果倍数相同，股价应该和每股盈利成比例。比较一下 12 ÷ 1 和 30 ÷ 3。'
+];
+choices.forEach((btn, index) => {
+  btn.onclick = () => {
+    choices.forEach(choice => choice.setAttribute('aria-pressed', choice === btn));
+    byId('feedback').textContent = feedback[index];
+  };
+});
+const pages = [...document.querySelectorAll('main section')];
+let current = 0;
+let deck = false;
+function showPage(index) {
+  current = Math.max(0, Math.min(index, pages.length - 1));
+  pages.forEach((page, i) => page.hidden = deck && i !== current);
+  document.querySelector('nav').hidden = !deck;
+  byId('prev').disabled = current === 0;
+  byId('next').disabled = current === pages.length - 1;
+  byId('progress').textContent = `${current + 1} / ${pages.length}`;
+  window.scrollTo(0, 0);
+}
+byId('mode').onclick = () => {
+  deck = !deck;
+  document.body.classList.toggle('deck', deck);
+  byId('mode').textContent = deck ? '返回自学' : '切换到投屏';
+  document.querySelectorAll('details').forEach(note => note.open = false);
+  if (deck) {
+    document.querySelector('[data-pair="20,2"]').click();
+    choices.forEach(choice => choice.removeAttribute('aria-pressed'));
+    byId('feedback').textContent = '';
+  }
+  showPage(0);
+};
+byId('prev').onclick = () => showPage(current - 1);
+byId('next').onclick = () => showPage(current + 1);
+document.addEventListener('keydown', event => {
+  if (!deck || event.target.matches('input,textarea,select') || event.altKey || event.metaKey || event.ctrlKey) return;
+  if (event.key === 'ArrowRight') showPage(current + 1);
+  if (event.key === 'ArrowLeft') showPage(current - 1);
+});
+</script>
+</body>
+</html>
