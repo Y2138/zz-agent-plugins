@@ -1,4 +1,4 @@
 interface:
   display_name: "Specz"
-  short_description: "维护最小恢复状态，按交付结果推进任务，按有效证据判断完成"
-  default_prompt: "使用 $specz 定位当前进度，按需维护最小账本，推进下一个可验证的交付单元并复用有效证据。"
+  short_description: "查找并恢复工程任务，在关键节点保存进展和验收证据"
+  default_prompt: "使用 $specz 恢复当前需求，核实已有成果，继续完成尚未通过验收的工作。"

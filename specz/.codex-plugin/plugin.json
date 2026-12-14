@@ -1,6 +1,6 @@
 {
   "name": "specz",
-  "version": "2.6.1",
+  "version": "2.7.0",
   "description": "A lightweight engineering-state protocol for capable coding models, with recoverable checkpoints, outcome-based work units, evidence-aware verification, and optional design documents.",
   "author": {
     "name": "zane",
